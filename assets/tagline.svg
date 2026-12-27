@@ -1,8 +1,20 @@
 <svg width="720" height="36" viewBox="0 0 720 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <text x="352" y="23" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="500" letter-spacing="0.2">
-    Turning complex systems into clean, shipped software.
-  </text>
-  <rect x="613" y="9" width="2.5" height="18" rx="1" fill="#60a5fa">
-    <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite" />
+  <defs>
+    <clipPath id="typeClip">
+      <rect x="110" y="0" width="0" height="36">
+        <animate attributeName="width" values="0;38;76;114;152;190;228;266;304;342;380;418;456;500" dur="2.2s" begin="0.15s" fill="freeze" calcMode="discrete" />
+      </rect>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#typeClip)">
+    <text x="112" y="23" textLength="494" lengthAdjust="spacing" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="500">
+      Turning complex systems into clean, shipped software.
+    </text>
+  </g>
+
+  <rect x="112" y="9" width="2.5" height="18" rx="1" fill="#60a5fa">
+    <animate attributeName="x" values="112;150;188;226;264;302;340;378;416;454;492;530;568;610" dur="2.2s" begin="0.15s" fill="freeze" calcMode="discrete" />
+    <animate attributeName="opacity" values="1;0;1" dur="0.95s" repeatCount="indefinite" />
   </rect>
 </svg>
