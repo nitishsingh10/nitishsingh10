@@ -1,0 +1,67 @@
+<svg width="430" height="180" viewBox="0 0 430 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="430" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b0f17" />
+      <stop offset="100%" stop-color="#111726" />
+    </linearGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="428.5" height="178.5" rx="12" fill="url(#cardBg)" stroke="#293246" stroke-width="1.2" />
+
+  <!-- Header -->
+  <text x="24" y="33" fill="#ff6b4a" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700">
+    GitHub Activity
+  </text>
+  <rect x="304" y="17" width="102" height="22" rx="11" fill="#171d2c" stroke="#2b354b" stroke-width="1" />
+  <text x="355" y="31.5" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500">
+    Last 12 mo
+  </text>
+
+  <line x1="24" y1="48" x2="406" y2="48" stroke="#1e293b" stroke-width="1" />
+
+  <!-- Tile 1: Contributions -->
+  <rect x="24" y="59" width="184" height="49" rx="8" fill="#131926" stroke="#222b3e" stroke-width="1" />
+  <circle cx="38" cy="75" r="4" fill="#22c55e" />
+  <text x="49" y="79" fill="#94a3b8" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">
+    Contributions
+  </text>
+  <text x="38" y="99" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" font-weight="700">
+    800
+  </text>
+
+  <!-- Tile 2: Commits -->
+  <rect x="222" y="59" width="184" height="49" rx="8" fill="#131926" stroke="#222b3e" stroke-width="1" />
+  <circle cx="236" cy="75" r="4" fill="#ff6b4a" />
+  <text x="247" y="79" fill="#94a3b8" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">
+    Commits
+  </text>
+  <text x="236" y="99" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" font-weight="700">
+    623
+  </text>
+
+  <!-- Tile 3: Pull Requests -->
+  <rect x="24" y="116" width="184" height="49" rx="8" fill="#131926" stroke="#222b3e" stroke-width="1" />
+  <circle cx="38" cy="132" r="4" fill="#60a5fa" />
+  <text x="49" y="136" fill="#94a3b8" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">
+    Pull Requests
+  </text>
+  <text x="38" y="156" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" font-weight="700">
+    16
+  </text>
+  <text x="194" y="155" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">
+    OSS + repos
+  </text>
+
+  <!-- Tile 4: Repositories -->
+  <rect x="222" y="116" width="184" height="49" rx="8" fill="#131926" stroke="#222b3e" stroke-width="1" />
+  <circle cx="236" cy="132" r="4" fill="#fbbf24" />
+  <text x="247" y="136" fill="#94a3b8" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">
+    Original Repos
+  </text>
+  <text x="236" y="156" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" font-weight="700">
+    39
+  </text>
+  <text x="392" y="155" text-anchor="end" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600">
+    3 ★
+  </text>
+</svg>
