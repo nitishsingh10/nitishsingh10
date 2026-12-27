@@ -105,6 +105,6 @@ CS undergrad at **PW Institute of Innovation** (Bengaluru, `2025–2029`) buildi
 ### GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nitishsingh10&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ff6b4a&icon_color=ff8c42&text_color=cbd5e1" height="165" alt="Nitish's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitishsingh10&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ff6b4a&text_color=cbd5e1&langs_count=8" height="165" alt="Top Languages" />
+  <img src="./assets/stats.svg" width="49%" alt="Nitish's GitHub Activity" />
+  <img src="./assets/langs.svg" width="49%" alt="Top Languages" />
 </div>
