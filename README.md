@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Nitish Singh — Full-Stack Engineer, Applied AI & RL, Developer Tools" width="100%" />
+  <img src="./assets/banner.webp" alt="Nitish Singh — Full-Stack Engineer, Applied AI & RL, Developer Tools" width="100%" />
 
   <br /><br />
 
