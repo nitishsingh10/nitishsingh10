@@ -1,20 +1,43 @@
 <svg width="720" height="36" viewBox="0 0 720 36" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <clipPath id="typeClip">
+    <!-- DecryptedText: left-to-right resolved clip -->
+    <clipPath id="revealClip">
       <rect x="110" y="0" width="0" height="36">
-        <animate attributeName="width" values="0;38;76;114;152;190;228;266;304;342;380;418;456;500" dur="2.2s" begin="0.15s" fill="freeze" calcMode="discrete" />
+        <animate attributeName="width" values="0;38;76;114;152;190;228;266;304;342;380;418;456;500" dur="2.1s" begin="0.15s" fill="freeze" calcMode="discrete" />
+      </rect>
+    </clipPath>
+
+    <!-- DecryptedText: moving scramble window ahead of reveal -->
+    <clipPath id="cipherClip">
+      <rect x="110" y="0" width="54" height="36">
+        <animate attributeName="x" values="110;148;186;224;262;300;338;376;414;452;490;528;566;612" dur="2.1s" begin="0.15s" fill="freeze" calcMode="discrete" />
       </rect>
     </clipPath>
   </defs>
 
-  <g clip-path="url(#typeClip)">
-    <text x="112" y="23" textLength="494" lengthAdjust="spacing" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="500">
+  <!-- Scrambling cipher layer (visible only inside sliding decode window) -->
+  <g clip-path="url(#cipherClip)">
+    <animate attributeName="opacity" values="1;1;0" keyTimes="0;0.98;1" dur="2.25s" begin="0.15s" fill="freeze" />
+    <text x="112" y="23" textLength="494" lengthAdjust="spacing" fill="#60a5fa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="600">
+      T#rn!ng c0mpl3x $yst3m$ 1nt0 cl3@n, sh!pp3d s0ftw@r3.
+      <animate attributeName="opacity" values="1;0;1" dur="0.18s" repeatCount="indefinite" calcMode="discrete" />
+    </text>
+    <text x="112" y="23" textLength="494" lengthAdjust="spacing" fill="#a78bfa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="600">
+      Txr*1ng c@mpl#x sy5t3ms int0 cl3an, sh1pp3d s0ftw4re.
+      <animate attributeName="opacity" values="0;1;0" dur="0.18s" repeatCount="indefinite" calcMode="discrete" />
+    </text>
+  </g>
+
+  <!-- Resolved clean text -->
+  <g clip-path="url(#revealClip)">
+    <text x="112" y="23" textLength="494" lengthAdjust="spacing" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="500">
       Turning complex systems into clean, shipped software.
     </text>
   </g>
 
+  <!-- Stepping + blinking cursor -->
   <rect x="112" y="9" width="2.5" height="18" rx="1" fill="#60a5fa">
-    <animate attributeName="x" values="112;150;188;226;264;302;340;378;416;454;492;530;568;610" dur="2.2s" begin="0.15s" fill="freeze" calcMode="discrete" />
+    <animate attributeName="x" values="112;150;188;226;264;302;340;378;416;454;492;530;568;610" dur="2.1s" begin="0.15s" fill="freeze" calcMode="discrete" />
     <animate attributeName="opacity" values="1;0;1" dur="0.95s" repeatCount="indefinite" />
   </rect>
 </svg>
